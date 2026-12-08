@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="payment_methods">
+        <item>QRIS / E-Wallet</item>
+        <item>Transfer Bank</item>
+        <item>Tunai di Kasir</item>
+    </string-array>
+</resources>
+

@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">KopiKita Digital</string>
+    <string name="title_activity_order">Form Pemesanan</string>
+    <string name="title_activity_summary">Ringkasan Transaksi</string>
+
+    <string name="header_menu_list">Daftar Menu Kopi Favorit</string>
+    <string name="menu_about">Tentang Aplikasi</string>
+    <string name="menu_location">Lokasi Outlet</string>
+
+    <string name="label_selected_product">Produk: %1$s</string>
+    <string name="label_customer_name">Nama Pemesan:</string>
+    <string name="hint_customer_name">Masukkan nama lengkap Anda</string>
+    <string name="label_size">Pilih Ukuran Minuman:</string>
+    <string name="size_small">Small (Harga Dasar)</string>
+    <string name="size_medium">Medium (+20% dari harga dasar)</string>
+    <string name="size_large">Large (+40% dari harga dasar)</string>
+
+    <string name="label_topping">Topping Tambahan:</string>
+    <string name="topping_espresso">Extra Shot Espresso (+Rp 5.000)</string>
+    <string name="topping_boba">Boba Cream (+Rp 4.000)</string>
+
+    <string name="label_payment">Metode Pembayaran:</string>
+    <string name="label_date">Tanggal Pengambilan:</string>
+    <string name="btn_select_date">Pilih Tanggal</string>
+    <string name="label_no_date_selected">Belum memilih tanggal</string>
+    <string name="label_selected_date_format">Tanggal: %1$s</string>
+    <string name="btn_submit_order">Proses Pesanan</string>
+    <string name="msg_error_empty_name">Nama pemesan wajib diisi!</string>
+
+    <string name="title_summary_receipt">Bukti Transaksi Pemesanan</string>
+    <string name="summary_template">Rincian Pesanan KopiKita:\nNama: %1$s\nMenu: %2$s\nMetode Bayar: %3$s\nTanggal Ambil: %4$s\nTotal Pembayaran: Rp %5$d</string>
+    <string name="title_chooser_share">Bagikan transaksi via</string>
+    <string name="btn_share">Bagikan Ringkasan Transaksi</string>
+
+    <string name="label_base_price_format">Harga Dasar: Rp %1$d</string>
+    <string name="btn_order_item">Pesan Ini</string>
+
+    <string name="msg_about_app">KopiKita v1.0 - Tugas 1 Pemrograman Bergerak</string>
+    <string name="msg_error_no_map_app">Tidak ada aplikasi peta yang tersedia</string>
+
+    <!-- Cart strings -->
+    <string name="btn_add_to_cart">Tambah ke Keranjang</string>
+    <string name="btn_view_cart">Lihat Keranjang</string>
+    <string name="btn_checkout">Proses Semua Pesanan</string>
+    <string name="title_activity_cart">Keranjang Belanja</string>
+
+    <!-- Quick Response (QR) Image strings -->
+    <string name="desc_qr_code">Kode Quick Response (QR) Pesanan</string>
+    <string name="label_qr_code_instruction">Scan Kode QR ini di kasir untuk pengambilan pesanan</string>
+    <string name="btn_save_qr">Simpan QR ke Galeri</string>
+    <string name="msg_qr_saved">Gambar QR berhasil disimpan ke Galeri (Pictures/KopKita)</string>
+    <string name="msg_qr_save_failed">Gagal menyimpan gambar QR ke Galeri</string>
+
+    <!-- Order History strings -->
+    <string name="menu_order_history">Daftar Pesanan</string>
+    <string name="title_activity_order_history">Daftar Pesanan Tersimpan</string>
+    <string name="msg_empty_history">Belum ada pesanan tersimpan</string>
+    <string name="btn_delete_all">Hapus Semua</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="label_order_customer">Pemesan: %1$s</string>
+    <string name="dialog_delete_title">Hapus Pesanan</string>
+    <string name="dialog_delete_message">Apakah Anda yakin ingin menghapus pesanan ini?</string>
+    <string name="dialog_delete_all_message">Apakah Anda yakin ingin menghapus SEMUA pesanan tersimpan?</string>
+    <string name="btn_yes">Ya, Hapus</string>
+    <string name="btn_no">Batal</string>
+
+    <!-- Navigation strings -->
+    <string name="btn_back_to_home">Kembali ke Halaman Utama</string>
+    <string name="brand_title">☕ KopiKita</string>
+    <string name="menu_history_btn">Riwayat</string>
+    <string name="menu_location_btn">Lokasi</string>
+    <string name="menu_about_btn">Info</string>
+</resources>
